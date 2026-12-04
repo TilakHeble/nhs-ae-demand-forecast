@@ -39,7 +39,6 @@ Independent-style review of the models in the [model development document](model
   - 4-hour quantiles are monotone in [0, 1] and probabilities valid
   - the chosen model beats seasonal naive at every level
 - **Dashboard:** runs end to end (Streamlit AppTest) and responds to region, threshold and measure inputs.
-- **Course:** every code block in `learn/` executes.
 
 ## 3. Data checks
 - **Merger restatement:** for each of the 21 retired codes, predecessor + successor is continuous across the merger month (see `notebooks/01`).

@@ -214,7 +214,6 @@ src/forecast.py     picks the best configuration from the backtest and forecasts
 src/report.py       compact result tables
 src/calibrate.py    split-conformal interval calibration, chosen by an online coverage test
 src/four_hour.py    4-hour performance risk: quantile LightGBM, conformal quantiles, threshold probabilities
-learn/              a 9-chapter course: time series basics → ETS → ARIMA → ML → breaks → probabilistic → reconciliation
 app/                Streamlit dashboard
 results/            forecasts, history, backtest summaries
 ```
@@ -228,7 +227,6 @@ results/            forecasts, history, backtest summaries
 
 ## Learn
 
-The [`learn/`](learn/README.md) folder is a 9-chapter course using this repo's data. It goes from STL decomposition and stationarity, through benchmarks and rolling-origin evaluation, ETS, ARIMA, global ML models and structural breaks, to probabilistic scoring, conformal calibration and the maths of reconciliation (BU/TD/OLS/WLS/MinT). It finishes with a page of interview questions. Every code block runs from the repo root.
 
 ---
 *Data: NHS England, A&E Attendances and Emergency Admissions, © Crown copyright, Open Government Licence v3.0.*

@@ -12,7 +12,6 @@ Time series forecasting end to end, on **every NHS England monthly A&E return fr
 - 📊 **[Live dashboard](https://nhs-ae-demand-forecast.streamlit.app/)**: drill from England to any trust, winter outlook, 4-hour risk with your own threshold, full model comparison
 - 📄 **[Executive summary](docs/executive_summary.md)** · [Model development document](docs/model_development_document.md) · [Validation report](docs/validation_report.md)
 - 📓 **[notebooks/](notebooks/)**: six run notebooks, from the raw data to the 4-hour risk model
-- 🎓 **[learn/](learn/README.md)**: an 8-lesson time series course on this project's data, plus interview questions, a cheat sheet and a glossary
 
 ## Headline results
 
@@ -141,7 +140,7 @@ make forecast    # refit the winning configuration
 make calibrate   # choose interval calibration online, refresh forecasts
 make four_hour   # 4-hour risk model
 make notebooks   # execute notebooks/src/*.py -> notebooks/*.ipynb + docs/figures
-make test        # 46 tests: ingest, contracts, reclassification, reconciliation maths, models, outputs, dashboard, course
+make test        # 37 tests: ingest, contracts, reclassification, reconciliation maths, models, outputs, dashboard
 ```
 
 ## Repository structure
@@ -161,7 +160,6 @@ src/nhsae/
 notebooks/       01 data & restatement · 02 demand patterns · 03 models & backtest · 04 reconciliation
                  05 intervals & calibration · 06 4-hour risk   (sources in notebooks/src/)
 docs/            executive summary · model development document · validation report · figures
-learn/           8 lessons + interview questions, cheat sheet, glossary
 app/             Streamlit dashboard
 tests/           pytest suite (run in CI)
 data/raw/        NHS England monthly CSVs (bundled with source URLs), provider→ICB mapping
